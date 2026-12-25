@@ -6,7 +6,6 @@ namespace ShapeFactory
         double GetArea();
     }
 
-    
     public class Circle : Shape
     {
         private double radius;
@@ -66,7 +65,6 @@ namespace ShapeFactory
         }
     }
 
-
     public static class ShapeFactory
     {
         public static Shape CreateShape(string type)
@@ -75,17 +73,12 @@ namespace ShapeFactory
             {
                 case "circle":
                     return new Circle(5);
-
                 case "square":
                     return new Square(4);
-
                 case "triangle":
                     return new Triangle(6, 4);
-
                 default:
-                    throw new ArgumentException(
-                        "Неизвестный тип фигуры."
-                    );
+                    throw new ArgumentException("Неизвестный тип фигуры.");
             }
         }
     }
